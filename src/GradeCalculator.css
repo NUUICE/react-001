@@ -1,0 +1,123 @@
+.container {
+  max-width: 600px;
+  width: 100%;
+  margin: 0;                 
+  padding: 20px;
+  border-radius: 12px;
+  background: #fafafa;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input-row input,
+.input-row select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1;
+  font-size: 14px;
+}
+
+.input-row button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #4caf50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-row button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.input-row button:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.course-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.course-item span.grade {
+  font-weight: bold;
+}
+
+.course-item span.grade.f {
+  color: red;
+}
+
+.course-item button {
+  border: none;
+  background: #f44336;
+  color: white;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.course-item button:hover {
+  background: #d32f2f;
+}
+
+.summary {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+.actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2196f3;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.actions button:hover {
+  background: #1976d2;
+}
+
+.gpa {
+  font-weight: bold;
+  font-size: 16px;
+  color: #222;
+}
